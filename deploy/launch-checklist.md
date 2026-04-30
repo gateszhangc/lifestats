@@ -50,16 +50,16 @@ Default repository variables:
 
 ## Validation Log (fill during launch)
 
-- Fleet newTag:
-- Argo CD app status:
-- Workload image:
-- Live apex HTTP:
-- Live www HTTP:
-- Live sitemap HTTP:
-- GSC permission level:
-- GSC owner confirmed:
-- GSC sitemap listed:
-- Browser render:
-- Browser images:
-- Navbar height vs `https://autoresearch.lol/`:
+- Fleet newTag: `4019b8a449387ce0b367bdf76980289a5fefcda5`
+- Argo CD app status: `Synced Healthy`
+- Workload image: `registry.144.91.77.245.sslip.io/lifestats:4019b8a449387ce0b367bdf76980289a5fefcda5`
+- Live apex HTTP: `https://lifestats.lol/` -> `200`
+- Live www HTTP: `https://www.lifestats.lol/` -> `308` (Location: `https://lifestats.lol/`)
+- Live sitemap HTTP: `https://lifestats.lol/sitemap.xml` -> `200`
+- GSC permission level: `siteOwner`
+- GSC owner confirmed: `true`
+- GSC sitemap listed: `true`
+- Browser render: `PASS` (Playwright, HTTP 200)
+- Browser images: `PASS` (0 images; canvas only)
+- Navbar height vs `https://autoresearch.lol/`: `73px` vs `90px` (not taller)
 
