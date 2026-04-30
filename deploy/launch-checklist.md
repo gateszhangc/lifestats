@@ -37,8 +37,8 @@ Default repository variables:
 
 - Registrar: Porkbun
 - DNS host: Cloudflare
-- Cloudflare zone id: `${CLOUDFLARE_ZONE_ID}`
-- Cloudflare assigned nameservers: `${CLOUDFLARE_ASSIGNED_NS_1}`, `${CLOUDFLARE_ASSIGNED_NS_2}`
+- Cloudflare zone id: `f7aabca4f14beae73f81d8ae8cfef98f`
+- Cloudflare assigned nameservers: `jaziel.ns.cloudflare.com`, `sandra.ns.cloudflare.com`
 - Apex DNS: `A 144.91.77.245`
 - `www`: `CNAME lifestats.lol` (no Cloudflare proxy)
 - Preview URL (sslip): `https://lifestats.144.91.77.245.sslip.io/`
