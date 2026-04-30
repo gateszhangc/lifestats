@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Life Stats | Your Birthdate in Numbers and Facts</title>
+    <link rel="canonical" href="https://lifestats.lol/" />
+    <meta
+      name="description"
+      content="Life Stats turns your birthdate into fascinating numbers and facts, including days alive, heartbeats, breaths, blinks, sleep, trips around the sun, and events that have happened since you were born."
+    />
+    <meta
+      name="keywords"
+      content="life stats, Life Stats, birthdate calculator, your birthdate, days alive, heartbeats, breaths, blinks, sleep stats, age calculator, life in numbers, around the sun, personal statistics, Neal Fun life stats"
+    />
+    <meta name="author" content="Life Stats Guide" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Life Stats | Your Birthdate in Numbers and Facts" />
+    <meta property="og:url" content="https://lifestats.lol/" />
+    <meta
+      property="og:description"
+      content="Enter a birthdate and explore life in numbers: days lived, heartbeats, breaths, blinks, time asleep, and other surprising personal statistics."
+    />
+    <meta property="og:site_name" content="Life Stats" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Life Stats | Your Birthdate in Numbers" />
+    <meta
+      name="twitter:description"
+      content="A playful, reflective Life Stats page that converts your birthdate into personal numbers and facts."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Life Stats home">
+        <canvas id="brand-canvas" class="brand-canvas" width="48" height="48" aria-hidden="true"></canvas>
+        <span>Life Stats</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="#calculator">Calculator</a>
+        <a href="#numbers">Numbers</a>
+        <a href="#meaning">Meaning</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Your birthdate, transformed</p>
+          <h1>Life Stats turns your life into numbers and facts.</h1>
+          <p class="hero-lede">
+            Enter your birthdate to see how many days you have lived, how many times your heart may have beaten, how many breaths you have taken, how many hours you have slept, and how far you have traveled around the sun.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="https://graphify.homes/" rel="noopener">Start exploring</a>
+            <a class="secondary-button" href="#calculator">Enter your birthdate</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Life Stats canvas preview">
+          <div class="panel-topline">
+            <span>Personal statistics</span>
+            <strong>Birthdate based</strong>
+          </div>
+          <canvas id="life-canvas" class="life-canvas" width="720" height="420" aria-label="Canvas-designed Life Stats logo and statistics preview"></canvas>
+          <div class="stat-stack">
+            <div>
+              <span>Input</span>
+              <strong>Birthdate</strong>
+            </div>
+            <div>
+              <span>Time lived</span>
+              <strong>Days</strong>
+            </div>
+            <div>
+              <span>Body stats</span>
+              <strong>Heartbeats</strong>
+            </div>
+            <div>
+              <span>Perspective</span>
+              <strong>Sun trips</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="source-strip" aria-label="Life Stats categories">
+        <span>Days Alive</span>
+        <span>Heartbeats</span>
+        <span>Breaths</span>
+        <span>Blinks</span>
+        <span>Sleep</span>
+        <span>Orbit Distance</span>
+      </section>
+
+      <section id="calculator" class="calculator-section">
+        <div class="calculator-copy">
+          <p class="eyebrow">Your Birthdate</p>
+          <h2>Pick a date and generate a small snapshot of your life so far.</h2>
+          <p>
+            The original Life Stats idea is simple and memorable: enter when you were born, then see ordinary parts of life become surprisingly large numbers. This version keeps that playful spirit with quick estimates you can read instantly.
+          </p>
+        </div>
+        <form class="birth-form" id="birth-form">
+          <label>
+            Month
+            <select id="birth-month" required>
+              <option value="">Select</option>
+              <option value="0">January</option>
+              <option value="1">February</option>
+              <option value="2">March</option>
+              <option value="3">April</option>
+              <option value="4">May</option>
+              <option value="5">June</option>
+              <option value="6">July</option>
+              <option value="7">August</option>
+              <option value="8">September</option>
+              <option value="9">October</option>
+              <option value="10">November</option>
+              <option value="11">December</option>
+            </select>
+          </label>
+          <label>
+            Day
+            <input id="birth-day" type="number" min="1" max="31" placeholder="Day" required />
+          </label>
+          <label>
+            Year
+            <input id="birth-year" type="number" min="1900" max="2026" placeholder="Year" required />
+          </label>
+          <button type="submit">Go &gt;&gt;&gt;</button>
+          <p class="form-note" id="form-note">No data leaves this page. The calculator runs locally in your browser.</p>
+        </form>
+      </section>
+
+      <section id="numbers" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Life in Numbers</p>
+          <h2>Stats that make time feel visible.</h2>
+        </div>
+        <div class="result-grid" id="result-grid">
+          <article class="result-card">
+            <span>Days alive</span>
+            <strong data-stat="days">-</strong>
+            <p>The most direct measure of how long your story has been running.</p>
+          </article>
+          <article class="result-card">
+            <span>Heartbeats</span>
+            <strong data-stat="heartbeats">-</strong>
+            <p>Estimated at an average resting pace across every minute lived.</p>
+          </article>
+          <article class="result-card">
+            <span>Breaths taken</span>
+            <strong data-stat="breaths">-</strong>
+            <p>Every inhale and exhale becomes part of the total.</p>
+          </article>
+          <article class="result-card">
+            <span>Blinks</span>
+            <strong data-stat="blinks">-</strong>
+            <p>A tiny action repeated enough times to become enormous.</p>
+          </article>
+          <article class="result-card">
+            <span>Hours asleep</span>
+            <strong data-stat="sleep">-</strong>
+            <p>Roughly one third of life translated into hours.</p>
+          </article>
+          <article class="result-card">
+            <span>Trips around the sun</span>
+            <strong data-stat="years">-</strong>
+            <p>Your age reframed as completed solar orbits.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="meaning" class="meaning-section">
+        <div class="meaning-copy">
+          <p class="eyebrow">Why It Works</p>
+          <h2>Life Stats is playful because the numbers are personal.</h2>
+          <p>
+            A birthdate is ordinary until it becomes a timeline. The appeal of Life Stats is not precision down to the last heartbeat. It is the shift in perspective: your body, routines, sleep, memories, and world events become measurable clues about how much has already happened.
+          </p>
+        </div>
+        <div class="meaning-list">
+          <div class="meaning-item">
+            <span>Reflect</span>
+            <p>Seeing days and hours makes the passage of time feel concrete without turning it into a productivity lecture.</p>
+          </div>
+          <div class="meaning-item">
+            <span>Compare</span>
+            <p>Heartbeats, breaths, blinks, and sleep make familiar human experiences easier to compare across a lifetime.</p>
+          </div>
+          <div class="meaning-item">
+            <span>Connect</span>
+            <p>Life stats can sit beside historical events, cultural changes, or global milestones that happened after you were born.</p>
+          </div>
+          <div class="meaning-item">
+            <span>Share</span>
+            <p>The numbers are simple enough to tell a friend, which is why the concept works so well as an interactive web experiment.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="facts-section">
+        <div class="facts-document">
+          <div class="doc-header">
+            <div>
+              <p class="eyebrow">Estimate Notes</p>
+              <h2>These stats are approximations, not medical measurements.</h2>
+            </div>
+            <span>Personal facts</span>
+          </div>
+          <div class="doc-grid">
+            <div>
+              <h3>Heartbeats vary</h3>
+              <p>Resting heart rate changes by person, activity, age, health, and stress. A single average gives a playful estimate, not a diagnosis.</p>
+            </div>
+            <div>
+              <h3>Sleep is personal</h3>
+              <p>Eight hours per day is a simple baseline. Real sleep changes with age, work, health, parenting, travel, and habits.</p>
+            </div>
+            <div>
+              <h3>Orbit distance is huge</h3>
+              <p>Earth travels roughly 584 million miles around the sun each year, so even one birthday represents an enormous trip.</p>
+            </div>
+            <div>
+              <h3>World events add context</h3>
+              <p>Birthdate-based facts become richer when paired with music, technology, discoveries, and events that happened during your life.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq-section">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Quick answers about Life Stats.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>What is Life Stats?</summary>
+            <p>Life Stats is an interactive idea where you enter a birthdate and see personal statistics such as days alive, heartbeats, breaths, blinks, sleep, and other facts.</p>
+          </details>
+          <details>
+            <summary>Are the numbers exact?</summary>
+            <p>No. They are estimates based on common averages. The goal is reflection and curiosity, not precise medical or scientific measurement.</p>
+          </details>
+          <details>
+            <summary>Does the form store my birthdate?</summary>
+            <p>No. This static page calculates locally in your browser and does not send or store the birthdate.</p>
+          </details>
+          <details>
+            <summary>Why use a birthdate?</summary>
+            <p>A birthdate creates a personal timeline. It lets simple daily actions become lifetime-scale numbers that are easy to understand and share.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Life Stats</strong>
+        <p>Your birthdate turned into numbers, facts, and a more tangible sense of time.</p>
+      </div>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="./canvas-design.js"></script>
+  </body>
+</html>

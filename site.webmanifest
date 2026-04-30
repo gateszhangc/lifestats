@@ -1,0 +1,16 @@
+{
+  "name": "Life Stats",
+  "short_name": "Life Stats",
+  "description": "Turn your birthdate into fascinating numbers and facts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f6f0",
+  "theme_color": "#201d28",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "72x72",
+      "type": "image/svg+xml"
+    }
+  ]
+}

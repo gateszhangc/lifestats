@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <rect x="1" y="1" width="70" height="70" rx="18" fill="#201d28"/>
+  <circle cx="36" cy="36" r="21" fill="none" stroke="#e5aa3d" stroke-width="4"/>
+  <path d="M36 36V21M36 36 49 42" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="36" cy="36" r="5" fill="#36a878"/>
+  <text x="24" y="63" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">life</text>
+</svg>
